@@ -1,4 +1,40 @@
-//Dialog of the first example is given below.
+#include <iostream>
+#include <string>
+using namespace std;
+
+int main() {
+    string N, mov, dayfree, final;
+    int ID, gear;
+
+    cout << "Fahsai: Sawadee ka...Can you tell me your name?" << "\n";
+    cout << "?????: ";
+    getline(cin, N);
+
+    cout << "Fahsai: Wow!!! " << N << " is a really cool name." << "\n";
+    cout << "Fahsai: I think you are an Engineering student. What is your student ID?" << "\n";
+    cout << N << ": ";
+    cin >> ID;
+    cin.ignore();
+
+    gear = (ID / 10000000) - 12;
+
+    cout << "Fahsai: I think you may be GEAR " << gear << ". I have a free movie ticket for you." << "\n";
+    cout << "Fahsai: Let's go to the cinema together!!!" << "\n";
+    cout << "Fahsai: What movie do you want to watch?" << "\n";
+    cout << N << ": ";
+    getline(cin, mov);
+
+    cout << "Fahsai: So....which day are you free to go with me?" << "\n";
+    cout << N << ": ";
+    getline(cin, dayfree);
+
+    cout << "Fahsai: " << dayfree << "....that is OK!!! I'm looking forward to watching " << mov << " with you." << "\n";
+    cout << N << ": ";
+    getline(cin, final);
+
+    cout << "Fahsai: 555+ see you " << dayfree << ". Bye Bye \\(^ ^)/";
+    return 0;
+}
 
 /*
 Fahsai: Sawadee ka...Can you tell me your name?
